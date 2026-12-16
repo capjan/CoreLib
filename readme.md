@@ -2,7 +2,11 @@
 
 [![Build and Test](https://github.com/capjan/CoreLib/actions/workflows/dotnet.yml/badge.svg)](https://github.com/capjan/CoreLib/actions/workflows/dotnet.yml)
 
-Consider this library as productivity boost to achieve stated development goals faster in .NET.
+CoreLib provides .NET utilities for [retrying operations](https://github.com/capjan/CoreLib/blob/main/Core/Doc/ControlFlow/MultiAttempt.md), [working with files](https://github.com/capjan/CoreLib/blob/main/Core/Doc/IO.md) and [parsing text](https://github.com/capjan/CoreLib/blob/main/Core/Doc/Parser/README.md).
+
+## Upgrading to 13
+
+Version 13 removes `Core.Logging` and targets `net10.0` and `netstandard2.0`. If you use the old logger, follow the [migration guide](https://github.com/capjan/CoreLib/blob/main/Core/Doc/Migrations/13.0.md) before upgrading.
 
 # Pros
 
@@ -20,6 +24,10 @@ Consider this library as productivity boost to achieve stated development goals 
 
 # Getting started
 
-1. Install CoreLib via [NuGet](https://www.nuget.org/packages/Cap.Core/) 
-(Package **Cap.Core**) 
-2. Read the [documentation](./Core/Doc/README.md) to learn how to use the provided solutions
+Run this in the directory containing your project file.
+
+```sh
+dotnet add package Cap.Core
+```
+
+Browse the [documentation](https://github.com/capjan/CoreLib/blob/main/Core/Doc/README.md) for examples.
